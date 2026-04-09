@@ -1,0 +1,5 @@
+{
+  "name": "Intuitive Todo",
+  "description": "A clean, real-time TODO list with Google Authentication and Firebase backend.",
+  "requestFramePermissions": []
+}
